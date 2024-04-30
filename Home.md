@@ -6,7 +6,7 @@ Essa Wiki documenta todas as etapas de implementação de um servidor proposto p
 
 # Especificações Técnicas
 
-Processador: Intel i5-1005G1 CPU @ 4.50GHz × 8
+Processador: Intel i5-10300h CPU @ 4.50GHz × 8
 
 Memória RAM: 16GB
 
