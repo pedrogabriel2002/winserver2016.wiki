@@ -10,7 +10,7 @@ Processador: Intel i5-10300h CPU @ 4.50GHz × 8
 
 Memória RAM: 16GB
 
-Sistema Operacional: Debian 12
+Sistema Operacional: Windows 10
 
 Disco: SSD SATA 3 512GB
 
